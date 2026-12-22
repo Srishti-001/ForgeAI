@@ -1,0 +1,42 @@
+[
+  {
+    "iteration": 1,
+    "why": "prompt_defect",
+    "change": "added rule: When answering questions, ensure all information is directly sourced from provided documents such as LeavePolicy, BusinessTravelPolicy, and CodeOfConduct.",
+    "addressed": [
+      "case02",
+      "case08",
+      "case12",
+      "case14"
+    ],
+    "score_before": 50.0,
+    "score_after": 41.7,
+    "kept": false
+  },
+  {
+    "iteration": 2,
+    "why": "hallucination",
+    "change": "added rule: When answering questions, ensure all information is directly sourced from provided context and tool results, and do not make assumptions or provide information not explicitly stated or calculated from the given data.",
+    "addressed": [
+      "case11",
+      "case15"
+    ],
+    "score_before": 50.0,
+    "score_after": 50.0,
+    "kept": false
+  },
+  {
+    "iteration": 3,
+    "why": "prompt_defect",
+    "change": "added rule: When answering questions, ensure all information is directly sourced from provided documents such as LeavePolicy, BusinessTravelPolicy, and CodeOfConduct.",
+    "addressed": [
+      "case02",
+      "case08",
+      "case12",
+      "case14"
+    ],
+    "score_before": 50.0,
+    "score_after": 41.7,
+    "kept": false
+  }
+]

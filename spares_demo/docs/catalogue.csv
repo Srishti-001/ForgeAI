@@ -1,0 +1,11 @@
+part_no,description,category,supplier,unit_price_usd,stock_qty,reorder_level
+BW-1001,Fuel injector nozzle,Main engine,Nordic Marine Spares,185,42,10
+BW-1002,Piston ring set,Main engine,Nordic Marine Spares,640,6,8
+BW-1003,Exhaust valve spindle,Main engine,Nordic Marine Spares,1250,3,4
+BW-1004,Cylinder head gasket,Aux engine,Nordic Marine Spares,95,30,12
+BW-2001,Centrifugal pump impeller,Pumps,Harbor Pump Co,310,14,5
+BW-2002,Mechanical seal 45mm,Pumps,Harbor Pump Co,78,0,10
+BW-2003,Pump shaft sleeve,Pumps,Harbor Pump Co,120,9,6
+BW-2004,Bearing kit 6310,Pumps,Harbor Pump Co,66,25,10
+BW-3001,Oil filter element,Filters,Nordic Marine Spares,22,120,50
+BW-3002,Fuel filter element,Filters,Nordic Marine Spares,28,35,50

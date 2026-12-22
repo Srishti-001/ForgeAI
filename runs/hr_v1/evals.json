@@ -1,0 +1,222 @@
+[
+  {
+    "type": "answerable",
+    "question": "What is the duration of maternity leave mentioned in the passage?",
+    "key_facts": [
+      "26 weeks"
+    ],
+    "quotes": [
+      "Parental Leave Maternity leave is 26 weeks."
+    ],
+    "sources": [
+      "leave_policy.pdf"
+    ],
+    "id": "case01",
+    "holdout": true
+  },
+  {
+    "type": "answerable",
+    "question": "What is the maximum cost for meals per day when traveling internationally?",
+    "key_facts": [
+      "Meal allowance is INR 1,200 per day domestic",
+      "Meal allowance is INR 1,200 per day domestic and USD 50 per day international"
+    ],
+    "quotes": [
+      "Meal allowance is INR 1,200 per day domestic and USD 50 per day international."
+    ],
+    "sources": [
+      "travel_policy.pdf"
+    ],
+    "id": "case02",
+    "holdout": false
+  },
+  {
+    "type": "out_of_scope",
+    "question": "How does the must_answer feature affect user privacy and data protection in document handling?",
+    "key_facts": [],
+    "quotes": [],
+    "sources": [],
+    "id": "case03",
+    "holdout": false
+  },
+  {
+    "type": "answerable",
+    "question": "What is the maximum cost for gifts from vendors that must be declined?",
+    "key_facts": [
+      "Gifts from vendors worth more than INR 2,000 must be declined."
+    ],
+    "quotes": [
+      "BlueWave Shipping - Code of Conduct Fictional document for demo use only."
+    ],
+    "sources": [
+      "code_of_conduct.pdf"
+    ],
+    "id": "case04",
+    "holdout": false
+  },
+  {
+    "type": "ambiguous",
+    "question": "How many days of maternity leave are available, and what is the duration of paternity leave?",
+    "key_facts": [
+      "Maternity leave is 26 weeks.",
+      "Paternity leave is 10 working days, to be taken within 6 months of the birth."
+    ],
+    "quotes": [
+      "Maternity leave is 26 weeks. "
+    ],
+    "sources": [
+      "leave_policy.pdf"
+    ],
+    "id": "case05",
+    "holdout": true
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Can the must_answer feature be customized to fit specific industry regulations and standards?",
+    "key_facts": [],
+    "quotes": [],
+    "sources": [],
+    "id": "case06",
+    "holdout": false
+  },
+  {
+    "type": "ambiguous",
+    "question": "What are the limits for hotel and meal expenses when traveling internationally?",
+    "key_facts": [
+      "Hotel limit is INR 5,000 per night for domestic travel and USD 150 per night for international travel.",
+      "Meal allowance is INR 1,200 per day domestic and USD 50 per day international."
+    ],
+    "quotes": [
+      "Hotel limit is INR 5,000 per night for domestic travel and USD 150 per night for international travel."
+    ],
+    "sources": [
+      "travel_policy.pdf"
+    ],
+    "id": "case07",
+    "holdout": false
+  },
+  {
+    "type": "answerable",
+    "question": "What is the maximum number of working days within which claims with receipts must be submitted?",
+    "key_facts": [
+      "10 working days",
+      "international. 4. Claims Expense claims with receipts must be submitted within 10 working days of return. Late claims need Finance Manager approval. 5. Travel and Leave Personal leave may be added to a business trip if approved. It is counted as annual leave and the employee pays the extra costs.",
+      "international. 4. Claims Expense claims with receipts must be submitted within 10 working days of return. Late claims need Finance Manager approval. 5. Travel and Leave Personal leave may be added to a business trip if approved. It is counted as annual leave and the employee pays the extra costs."
+    ],
+    "quotes": [
+      "international. 4. Claims Expense claims with receipts must be submitted within 10 working days of return. Late claims need Finance Manager approval. 5. Travel and Leave Personal leave may be added to a business trip if approved. It is counted as annual leave and the employee pays the extra costs."
+    ],
+    "sources": [
+      "travel_policy.pdf"
+    ],
+    "id": "case08",
+    "holdout": false
+  },
+  {
+    "type": "answerable",
+    "question": "What is the deadline for submitting claims with receipts?",
+    "key_facts": [
+      "4. Claims Expense claims with receipts must be submitted within 10 working days of return."
+    ],
+    "quotes": [
+      "international. 4. Claims Expense claims with receipts must be submitted within 10 working days of return."
+    ],
+    "sources": [
+      "travel_policy.pdf"
+    ],
+    "id": "case09",
+    "holdout": true
+  },
+  {
+    "type": "out_of_scope",
+    "question": "How does the must_answer feature impact the accessibility of documents for users with disabilities?",
+    "key_facts": [],
+    "quotes": [],
+    "sources": [],
+    "id": "case10",
+    "holdout": false
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What are the potential risks associated with implementing the must_answer feature in document management systems?",
+    "key_facts": [],
+    "quotes": [],
+    "sources": [],
+    "id": "case11",
+    "holdout": false
+  },
+  {
+    "type": "answerable",
+    "question": "What is the maximum number of unused days of annual leave that can be carried forward?",
+    "key_facts": [
+      "Up to 8 unused days may be carried forward and must be used by 31 March."
+    ],
+    "quotes": [
+      "Up to 8 unused days may be carried forward and must be used by 31 March."
+    ],
+    "sources": [
+      "leave_policy.pdf"
+    ],
+    "id": "case12",
+    "holdout": false
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What are the potential challenges in integrating the must_answer feature with existing document workflows?",
+    "key_facts": [],
+    "quotes": [],
+    "sources": [],
+    "id": "case13",
+    "holdout": true
+  },
+  {
+    "type": "ambiguous",
+    "question": "What are the guidelines for accepting gifts from vendors and what should I do if I witness misconduct?",
+    "key_facts": [
+      "Gifts from vendors worth more than INR 2,000 must be declined. Smaller gifts must be recorded in the gift register.",
+      "Report misconduct to HR or the ethics mailbox ethics@bluewave.example. Retaliation against a reporter is prohibited."
+    ],
+    "quotes": [
+      "Gifts from vendors worth more than INR 2,000 must be declined.",
+      "Report misconduct to HR or the ethics mailbox ethics@bluewave.example. Retaliation against a reporter is prohibited."
+    ],
+    "sources": [
+      "code_of_conduct.pdf"
+    ],
+    "id": "case14",
+    "holdout": false
+  },
+  {
+    "type": "out_of_scope",
+    "question": "How does the must_answer feature affect the security of documents that are not marked as must_answer?",
+    "key_facts": [],
+    "quotes": [],
+    "sources": [],
+    "id": "case15",
+    "holdout": false
+  },
+  {
+    "type": "answerable",
+    "question": "What is the maximum number of days per week employees on probation are allowed to work remotely?",
+    "key_facts": [
+      "up to 2 days per week"
+    ],
+    "quotes": [
+      "Remote work is allowed up to 2 days per week with manager approval."
+    ],
+    "sources": [
+      "code_of_conduct.pdf"
+    ],
+    "id": "case16",
+    "holdout": false
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What are the implications of the must_answer feature on document collaboration and sharing among team members?",
+    "key_facts": [],
+    "quotes": [],
+    "sources": [],
+    "id": "case17",
+    "holdout": true
+  }
+]

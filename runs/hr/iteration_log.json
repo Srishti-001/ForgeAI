@@ -1,0 +1,35 @@
+[
+  {
+    "iteration": 1,
+    "why": "hallucination",
+    "change": "added rule: For hallucination: instruct the assistant to set refused=true whenever specific procedures or details are missing from the context, rather than extrapolating from general guidelines.",
+    "addressed": [
+      "case04"
+    ],
+    "score_before": 93.8,
+    "score_after": 87.5,
+    "kept": false
+  },
+  {
+    "iteration": 2,
+    "why": "hallucination",
+    "change": "added rule: If the context does not directly answer the question, refuse. Never guess.",
+    "addressed": [
+      "case04"
+    ],
+    "score_before": 93.8,
+    "score_after": 93.8,
+    "kept": false
+  },
+  {
+    "iteration": 3,
+    "why": "hallucination",
+    "change": "added rule: If the context does not directly answer the question, refuse. Never guess.",
+    "addressed": [
+      "case04"
+    ],
+    "score_before": 93.8,
+    "score_after": 93.8,
+    "kept": false
+  }
+]

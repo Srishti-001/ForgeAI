@@ -1,0 +1,6 @@
+Prompt that describes these fictional demo documents (written with Claude's help):
+
+Create fictional demo data for a shipping company.
+1. HR: three short policy PDFs (leave, business travel, code of conduct) with exact numbers, limits and exceptions. Include some questions that need two documents. Do not cover salary.
+2. Ship spares: a 10-row catalogue CSV (part number, description, category, supplier, price, stock, reorder level) and two supplier terms PDFs with different lead times, discounts, shipping and warranty.
+3. A one-paragraph brief for each assistant.

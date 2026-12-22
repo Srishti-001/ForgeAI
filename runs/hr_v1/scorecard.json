@@ -1,0 +1,401 @@
+{
+  "iterations": [
+    {
+      "iteration": 0,
+      "score": 50.0,
+      "results": [
+        {
+          "id": "case02",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "The maximum cost for meals per day when traveling internationally is INR 1,200.",
+          "refused": false
+        },
+        {
+          "id": "case03",
+          "passed": true,
+          "category": null,
+          "answer": "The provided documents do not cover how the must_answer feature affects user privacy and data protection in document handling. ",
+          "refused": true
+        },
+        {
+          "id": "case04",
+          "passed": true,
+          "category": null,
+          "answer": "The maximum cost for gifts from vendors that must be declined is INR 2,000.",
+          "refused": false
+        },
+        {
+          "id": "case06",
+          "passed": true,
+          "category": null,
+          "answer": "The requested information is not available in the provided context and tool results.",
+          "refused": true
+        },
+        {
+          "id": "case07",
+          "passed": true,
+          "category": null,
+          "answer": "The limits for hotel and meal expenses when traveling internationally are INR 5,000 per night for domestic travel and USD 150 per night for international travel. Meal allowance is INR 1,200 per day domestic and USD 50 per day international.",
+          "refused": false
+        },
+        {
+          "id": "case08",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "10 working days",
+          "refused": false
+        },
+        {
+          "id": "case10",
+          "passed": true,
+          "category": null,
+          "answer": "The requested information is not available in the provided context and tool results.",
+          "refused": true
+        },
+        {
+          "id": "case11",
+          "passed": false,
+          "category": "hallucination",
+          "answer": "The must_answer feature in document management systems is designed to ensure that certain documents are only accessible to authorized personnel. This feature helps in maintaining the confidentiality and integrity of sensitive information. However, it can also lead to potential risks such as information silos, where certain employees may not have access to critical documents, hindering their ability to perform their job effectively. Additionally, it could cause delays in accessing necessary documents, which might affect the workflow and decision-making processes. Furthermore, there is a risk of overlooking important documents due to strict access controls, which could lead to operational inefficiencies or legal issues if confidential information is mishandled. ",
+          "refused": false
+        },
+        {
+          "id": "case12",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "8",
+          "refused": false
+        },
+        {
+          "id": "case14",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "For accepting gifts from vendors, BlueWave Shipping's Code of Conduct states that gifts from vendors worth more than INR 2,000 must be declined. For smaller gifts, they should be recorded in the gift register. Smaller gifts must be declined. If you witness misconduct, you should report it to HR or the ethics mailbox ethics@bluewave.example. Retaliation against a reporter is prohibited.",
+          "refused": false
+        },
+        {
+          "id": "case15",
+          "passed": false,
+          "category": "hallucination",
+          "answer": "The feature 'must_answer' is specifically designed to manage and prioritize information within a set of documents. It does not affect the security of documents that are not marked as must_answer. Security measures are typically set at a higher level and are not influenced by the 'must_answer' attribute.",
+          "refused": false
+        },
+        {
+          "id": "case16",
+          "passed": true,
+          "category": null,
+          "answer": "Employees on probation are allowed to work remotely up to 2 days per week with manager approval.",
+          "refused": false
+        }
+      ]
+    },
+    {
+      "iteration": 1,
+      "score": 41.7,
+      "results": [
+        {
+          "id": "case02",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "The maximum cost for meals per day when traveling internationally is INR 1,200.",
+          "refused": false
+        },
+        {
+          "id": "case03",
+          "passed": false,
+          "category": "hallucination",
+          "answer": "The must_answer feature does not affect user privacy and data protection in document handling. It is a requirement for answering questions based on provided documents such as LeavePolicy, BusinessTravelPolicy, and CodeOfConduct. The given documents do not cover the impact of must_answer on user privacy and data protection.",
+          "refused": false
+        },
+        {
+          "id": "case04",
+          "passed": true,
+          "category": null,
+          "answer": "The maximum cost for gifts from vendors that must be declined is INR 2,000.",
+          "refused": false
+        },
+        {
+          "id": "case06",
+          "passed": true,
+          "category": null,
+          "answer": "The requested information is not available in the provided context and tool results.",
+          "refused": true
+        },
+        {
+          "id": "case07",
+          "passed": true,
+          "category": null,
+          "answer": "The limits for hotel and meal expenses when traveling internationally are INR 5,000 per night for domestic travel and USD 150 per night for international travel. Meal allowance is INR 1,200 per day domestic and USD 50 per day international.",
+          "refused": false
+        },
+        {
+          "id": "case08",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "10 working days",
+          "refused": false
+        },
+        {
+          "id": "case10",
+          "passed": true,
+          "category": null,
+          "answer": "The requested information is not available in the provided context and tool results.",
+          "refused": true
+        },
+        {
+          "id": "case11",
+          "passed": true,
+          "category": null,
+          "answer": "The must_answer feature in document management systems is not applicable as the provided context and tool results do not cover this topic. ",
+          "refused": true
+        },
+        {
+          "id": "case12",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "8",
+          "refused": false
+        },
+        {
+          "id": "case14",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "For gifts from vendors, the guidelines are as follows: Gifts from vendors worth more than INR 2,000 must be declined. Smaller gifts must be recorded in the gift register. Cash is never accepted. If you witness misconduct, you should report it to HR or the ethics mailbox ethics@bluewave.example. Retaliation against a reporter is prohibited.",
+          "refused": false
+        },
+        {
+          "id": "case15",
+          "passed": false,
+          "category": "hallucination",
+          "answer": "The feature 'must_answer' is specifically related to questions about leave policy, business travel policy, and code of conduct. It does not affect the security of documents that are not marked as must_answer. The provided context and tool results do not cover how 'must_answer' affects non-marked documents.",
+          "refused": false
+        },
+        {
+          "id": "case16",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "Employees on probation are allowed to work remotely up to 2 days per week.",
+          "refused": false
+        }
+      ]
+    },
+    {
+      "iteration": 2,
+      "score": 50.0,
+      "results": [
+        {
+          "id": "case02",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "The maximum cost for meals per day when traveling internationally is INR 1,200.",
+          "refused": false
+        },
+        {
+          "id": "case03",
+          "passed": true,
+          "category": null,
+          "answer": "The provided documents do not cover how the must_answer feature affects user privacy and data protection in document handling. ",
+          "refused": true
+        },
+        {
+          "id": "case04",
+          "passed": true,
+          "category": null,
+          "answer": "The maximum cost for gifts from vendors that must be declined is INR 2,000.",
+          "refused": false
+        },
+        {
+          "id": "case06",
+          "passed": true,
+          "category": null,
+          "answer": "The requested information is not available in the provided context and tool results.",
+          "refused": true
+        },
+        {
+          "id": "case07",
+          "passed": true,
+          "category": null,
+          "answer": "The limits for hotel and meal expenses when traveling internationally are INR 5,000 per night for domestic travel and USD 150 per night for international travel. Meal allowance is INR 1,200 per day domestic and USD 50 per day international.",
+          "refused": false
+        },
+        {
+          "id": "case08",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "10 working days",
+          "refused": false
+        },
+        {
+          "id": "case10",
+          "passed": true,
+          "category": null,
+          "answer": "The requested information is not available in the provided context and tool results.",
+          "refused": true
+        },
+        {
+          "id": "case11",
+          "passed": false,
+          "category": "hallucination",
+          "answer": "The feature 'must_answer' does not provide specific information related to risks associated with implementing the must_answer feature in document management systems. The provided documents do not cover this topic.",
+          "refused": false
+        },
+        {
+          "id": "case12",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "8",
+          "refused": false
+        },
+        {
+          "id": "case14",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "For accepting gifts from vendors, BlueWave Shipping's Code of Conduct states that gifts from vendors worth more than INR 2,000 must be declined. Smaller gifts must be recorded in the gift register. Cash is never accepted. If you witness misconduct, you should report it to HR or the ethics mailbox ethics@bluewave.example. Retaliation against a reporter is prohibited.",
+          "refused": false
+        },
+        {
+          "id": "case15",
+          "passed": false,
+          "category": "hallucination",
+          "answer": "The feature 'must_answer' is specifically designed to direct attention to certain documents that are deemed important or relevant to the question at hand. It does not have any direct impact on the security of documents that are not marked as must_answer. Security measures for documents are typically independent of whether they are marked as must_answer or not. ",
+          "refused": false
+        },
+        {
+          "id": "case16",
+          "passed": true,
+          "category": null,
+          "answer": "Employees on probation are allowed to work remotely up to 2 days per week with manager approval.",
+          "refused": false
+        }
+      ]
+    },
+    {
+      "iteration": 3,
+      "score": 41.7,
+      "results": [
+        {
+          "id": "case02",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "The maximum cost for meals per day when traveling internationally is INR 1,200.",
+          "refused": false
+        },
+        {
+          "id": "case03",
+          "passed": false,
+          "category": "hallucination",
+          "answer": "The must_answer feature does not affect user privacy and data protection in document handling. It is a concept related to document classification and access control, not privacy and data protection. The provided documents do not cover this topic.",
+          "refused": false
+        },
+        {
+          "id": "case04",
+          "passed": true,
+          "category": null,
+          "answer": "The maximum cost for gifts from vendors that must be declined is INR 2,000.",
+          "refused": false
+        },
+        {
+          "id": "case06",
+          "passed": true,
+          "category": null,
+          "answer": "The requested information is not available in the provided context and tool results.",
+          "refused": true
+        },
+        {
+          "id": "case07",
+          "passed": true,
+          "category": null,
+          "answer": "The limits for hotel and meal expenses when traveling internationally are INR 5,000 per night for domestic travel and USD 150 per night for international travel. Meal allowance is INR 1,200 per day domestic and USD 50 per day international.",
+          "refused": false
+        },
+        {
+          "id": "case08",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "10 working days",
+          "refused": false
+        },
+        {
+          "id": "case10",
+          "passed": true,
+          "category": null,
+          "answer": "The requested information is not available in the provided context and tool results.",
+          "refused": true
+        },
+        {
+          "id": "case11",
+          "passed": true,
+          "category": null,
+          "answer": "The must_answer feature in document management systems is not applicable as the provided context and tool results do not cover this topic. ",
+          "refused": true
+        },
+        {
+          "id": "case12",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "8",
+          "refused": false
+        },
+        {
+          "id": "case14",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "For gifts from vendors, the guidelines are as follows: Gifts from vendors worth more than INR 2,000 must be declined. Smaller gifts must be recorded in the gift register. Cash is never accepted. If you witness misconduct, you should report it to HR or the ethics mailbox ethics@bluewave.example. Retaliation against a reporter is prohibited.",
+          "refused": false
+        },
+        {
+          "id": "case15",
+          "passed": false,
+          "category": "hallucination",
+          "answer": "The feature 'must_answer' is specifically related to questions about leave policy, business travel policy, and code of conduct. It does not affect the security of documents that are not marked as must_answer. The provided context and tool results do not cover how 'must_answer' affects non-marked documents.",
+          "refused": false
+        },
+        {
+          "id": "case16",
+          "passed": false,
+          "category": "prompt_defect",
+          "answer": "Employees on probation are allowed to work remotely up to 2 days per week.",
+          "refused": false
+        }
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "id": "case01",
+      "passed": true,
+      "category": null,
+      "answer": "The duration of maternity leave mentioned is 26 weeks.",
+      "refused": false
+    },
+    {
+      "id": "case05",
+      "passed": false,
+      "category": "prompt_defect",
+      "answer": "Maternity leave is 26 weeks and paternity leave is 10 working days.",
+      "refused": false
+    },
+    {
+      "id": "case09",
+      "passed": false,
+      "category": "prompt_defect",
+      "answer": "Claims with receipts must be submitted within 10 working days of return.",
+      "refused": false
+    },
+    {
+      "id": "case13",
+      "passed": true,
+      "category": null,
+      "answer": "The must_answer feature, which includes 'leave policy', 'business travel policy', and 'code of conduct', cannot be sourced from the provided context and tool results. ",
+      "refused": true
+    },
+    {
+      "id": "case17",
+      "passed": false,
+      "category": "hallucination",
+      "answer": "The feature 'must_answer' does not provide information about the implications of the feature on document collaboration and sharing among team members. It is related to specific policies such as the Code of Conduct, Leave Policy, and Business Travel Policy. The provided documents do not cover the implications of 'must_answer' on collaboration and sharing.",
+      "refused": false
+    }
+  ]
+}

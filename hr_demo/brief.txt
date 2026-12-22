@@ -1,0 +1,1 @@
+I need an assistant that answers HR policy questions for shore staff about leave, business travel and conduct. It should be polite and short, name the source document, and say so when the documents do not cover a question.

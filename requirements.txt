@@ -1,0 +1,7 @@
+requests
+pypdf
+pydantic>=2
+pyyaml
+numpy
+rank_bm25
+reportlab

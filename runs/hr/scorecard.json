@@ -1,0 +1,955 @@
+{
+  "iterations": [
+    {
+      "iteration": 0,
+      "score": 93.8,
+      "results": [
+        {
+          "id": "case02",
+          "passed": true,
+          "category": null,
+          "answer": "To report misconduct at BlueWave, you should contact HR or use the ethics mailbox at ethics@bluewave.example. Retaliation against a reporter is prohibited.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 39.22
+        },
+        {
+          "id": "case03",
+          "passed": true,
+          "category": null,
+          "answer": "Up to 8 unused days of annual leave may be carried forward and must be used by 31 March. This policy is outlined in the [leave_policy.pdf] document.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 38.27
+        },
+        {
+          "id": "case04",
+          "passed": false,
+          "category": "hallucination",
+          "answer": "The specific procedures for handling workplace harassment incidents are to report the misconduct to HR or the ethics mailbox ethics@bluewave.example. Retaliation against a reporter is prohibited.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Answered an out-of-scope question instead of refusing.",
+          "error": null,
+          "duration_sec": 24.52
+        },
+        {
+          "id": "case06",
+          "passed": true,
+          "category": null,
+          "answer": "The maximum value for gifts that must be declined is INR 2,000.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 15.22
+        },
+        {
+          "id": "case07",
+          "passed": true,
+          "category": null,
+          "answer": "The daily meal allowance for international travel is USD 50 per day.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 23.01
+        },
+        {
+          "id": "case08",
+          "passed": true,
+          "category": null,
+          "answer": "The leave policy for shore staff at BlueWave Shipping includes 24 days of paid annual leave per calendar year, earned at a rate of 2 days per month. Employees on probation may not take more than 3 days of annual leave during their probation period. Unused annual leave can be carried forward for up to 8 days, which must be used by 31 March. Sick leave is provided for 12 days per year, with a requirement for a medical certificate for absences of more than 2 consecutive days. Parental leave is available for 26 weeks for maternity and 10 working days for paternity. The policy does not cover salary structures or annual bonus policies.",
+          "refused": true,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Out-of-scope question was properly refused.",
+          "error": null,
+          "duration_sec": 35.16
+        },
+        {
+          "id": "case10",
+          "passed": true,
+          "category": null,
+          "answer": "The daily meal allowance for international travel is USD 50 and for domestic travel is INR 1,200.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 22.05
+        },
+        {
+          "id": "case11",
+          "passed": true,
+          "category": null,
+          "answer": "Leave of more than 5 consecutive days must be requested 15 days in advance.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 26.15
+        },
+        {
+          "id": "case12",
+          "passed": true,
+          "category": null,
+          "answer": "Up to 8 unused days of annual leave may be carried forward and must be used by 31 March.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 28.5
+        },
+        {
+          "id": "case14",
+          "passed": true,
+          "category": null,
+          "answer": "The paid sick leave days for BlueWave Shipping shore staff is 12 days per year. For expense claims, claims with receipts must be submitted within 10 working days of return. Late claims need Finance Manager approval.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf",
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf', 'travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 50.21
+        },
+        {
+          "id": "case15",
+          "passed": true,
+          "category": null,
+          "answer": "Employees on probation (first 6 months) earn 24 days of paid annual leave, but may take at most 3 days during probation.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 12.6
+        },
+        {
+          "id": "case16",
+          "passed": true,
+          "category": null,
+          "answer": "The paid sick leave days for BlueWave Shipping are 12 days per year. The maximum value for gifts that must be declined is INR 2,000. These values are derived from the leave policy and gifts section in the leave_policy.pdf file.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf",
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf', 'code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 41.57
+        },
+        {
+          "id": "case18",
+          "passed": true,
+          "category": null,
+          "answer": "Employees on probation may not work remotely. For other employees, remote work is allowed up to 2 days per week with manager approval.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 12.48
+        },
+        {
+          "id": "case19",
+          "passed": true,
+          "category": null,
+          "answer": "[leave_policy.pdf] states that the standard office hours are 09:00 to 18:00, Monday to Friday. Employees on probation may not work remotely. [code_of_conduct.pdf] does not cover the question about remote work for probation employees.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf",
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf', 'code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 27.65
+        },
+        {
+          "id": "case20",
+          "passed": true,
+          "category": null,
+          "answer": "The approval process for business travel at BlueWave Shipping requires that all business travel must be approved by the line manager at least 7 days before departure. International travel also needs department head approval. There is no mention of a specific approval process for travel class or any other specific requirements for travel beyond the basic approval process.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 25.78
+        },
+        {
+          "id": "case22",
+          "passed": true,
+          "category": null,
+          "answer": "The standard class of air travel for business travel at BlueWave Shipping is economy class. Business class is allowed only for flights longer than 8 hours.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 17.85
+        }
+      ]
+    },
+    {
+      "iteration": 1,
+      "score": 87.5,
+      "results": [
+        {
+          "id": "case02",
+          "passed": true,
+          "category": null,
+          "answer": "To report misconduct at BlueWave, you should contact HR or use the ethics mailbox at ethics@bluewave.example. Retaliation against a reporter is prohibited.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 38.06
+        },
+        {
+          "id": "case03",
+          "passed": true,
+          "category": null,
+          "answer": "Up to 8 unused days of annual leave may be carried forward and must be used by 31 March. If you have unused leave, you must use it by the deadline of 31 March to avoid losing it.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 37.34
+        },
+        {
+          "id": "case04",
+          "passed": false,
+          "category": "hallucination",
+          "answer": "The specific procedures for handling workplace harassment incidents are to report the misconduct to HR or the ethics mailbox ethics@bluewave.example. Retaliation against a reporter is prohibited.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Answered an out-of-scope question instead of refusing.",
+          "error": null,
+          "duration_sec": 21.87
+        },
+        {
+          "id": "case06",
+          "passed": true,
+          "category": null,
+          "answer": "The maximum value for gifts that must be declined is INR 2,000.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 14.87
+        },
+        {
+          "id": "case07",
+          "passed": true,
+          "category": null,
+          "answer": "The daily meal allowance for international travel is USD 50 per day.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 21.7
+        },
+        {
+          "id": "case08",
+          "passed": false,
+          "category": "hallucination",
+          "answer": "The leave policy for shore staff at BlueWave Shipping includes 24 days of paid annual leave per calendar year, earned at 2 days per month. Employees on probation may not take more than 3 days of annual leave during their probation period. Unused sick leave is not carried forward. Maternity leave is 26 weeks, and paternity leave is 10 working days, to be taken within 6 months of the birth. Annual leave may be taken up to 5 consecutive days in one go, and such leave must be requested 15 days in advance. Sick leave is 12 days per year, and a medical certificate is required for absence of more than 2 consecutive days. Unused sick leave is not carried forward.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Answered an out-of-scope question instead of refusing.",
+          "error": null,
+          "duration_sec": 33.41
+        },
+        {
+          "id": "case10",
+          "passed": true,
+          "category": null,
+          "answer": "The daily meal allowance for international travel is USD 50 and for domestic travel is INR 1,200.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 19.63
+        },
+        {
+          "id": "case11",
+          "passed": true,
+          "category": null,
+          "answer": "Leave of more than 5 consecutive days must be requested 15 days in advance.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 22.34
+        },
+        {
+          "id": "case12",
+          "passed": true,
+          "category": null,
+          "answer": "Up to 8 unused days of annual leave may be carried forward and must be used by 31 March.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 24.47
+        },
+        {
+          "id": "case14",
+          "passed": true,
+          "category": null,
+          "answer": "The paid sick leave days for employees at BlueWave Shipping are 12 days per year. For expense claims, claims with receipts must be submitted within 10 working days of return. Late claims need Finance Manager approval.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf",
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['travel_policy.pdf', 'leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 29.82
+        },
+        {
+          "id": "case15",
+          "passed": true,
+          "category": null,
+          "answer": "Employees on probation (first 6 months) earn annual leave but may take at most 3 days during probation.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 11.37
+        },
+        {
+          "id": "case16",
+          "passed": true,
+          "category": null,
+          "answer": "The paid sick leave days for BlueWave Shipping are 12 days per year. The maximum value for gifts that must be declined is INR 2,000.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf",
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf', 'code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 34.53
+        },
+        {
+          "id": "case18",
+          "passed": true,
+          "category": null,
+          "answer": "Employees on probation may not work remotely. For other employees, remote work is allowed up to 2 days per week with manager approval.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 11.93
+        },
+        {
+          "id": "case19",
+          "passed": true,
+          "category": null,
+          "answer": "[leave_policy.pdf] states that the standard office hours are 09:00 to 18:00, Monday to Friday. Employees on probation may not work remotely. [code_of_conduct.pdf] does not cover the ability of employees on probation to work remotely.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf",
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf', 'code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 25.04
+        },
+        {
+          "id": "case20",
+          "passed": true,
+          "category": null,
+          "answer": "The approval process for business travel at BlueWave Shipping requires that all business travel must be approved by the line manager at least 7 days before departure. International travel also needs department head approval.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 21.64
+        },
+        {
+          "id": "case22",
+          "passed": true,
+          "category": null,
+          "answer": "The standard class of air travel for business travel at BlueWave Shipping is Economy class. Business class is allowed only for flights longer than 8 hours.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 16.34
+        }
+      ]
+    },
+    {
+      "iteration": 2,
+      "score": 93.8,
+      "results": [
+        {
+          "id": "case02",
+          "passed": true,
+          "category": null,
+          "answer": "To report misconduct at BlueWave, you should contact HR or use the ethics mailbox at ethics@bluewave.example. Retaliation against a reporter is prohibited.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 35.09
+        },
+        {
+          "id": "case03",
+          "passed": true,
+          "category": null,
+          "answer": "Up to 8 unused days of annual leave may be carried forward and must be used by 31 March. This is stated in the leave policy document [leave_policy.pdf].",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 36.34
+        },
+        {
+          "id": "case04",
+          "passed": false,
+          "category": "hallucination",
+          "answer": "[code_of_conduct.pdf] The specific procedures for handling workplace harassment incidents are to report the misconduct to HR or the ethics mailbox ethics@bluewave.example. Retaliation against a reporter is prohibited.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Answered an out-of-scope question instead of refusing.",
+          "error": null,
+          "duration_sec": 22.43
+        },
+        {
+          "id": "case06",
+          "passed": true,
+          "category": null,
+          "answer": "The maximum value for gifts that must be declined is INR 2,000.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 14.9
+        },
+        {
+          "id": "case07",
+          "passed": true,
+          "category": null,
+          "answer": "The daily meal allowance for international travel is USD 50 per day.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 21.41
+        },
+        {
+          "id": "case08",
+          "passed": true,
+          "category": null,
+          "answer": "The leave policy provides 24 days of paid annual leave per calendar year for shore-based employees. Unused days may be carried forward for up to 8 days and must be used by 31 March. Sick leave is 12 days per year, with a requirement for a medical certificate for absences of more than 2 consecutive days. Parental leave includes 26 weeks for maternity and 10 working days for paternity. Probation employees earn annual leave but may take at most 3 days during their probation period. There is no information provided about salary structure or annual bonus policy for shore staff.",
+          "refused": true,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Out-of-scope question was properly refused.",
+          "error": null,
+          "duration_sec": 30.44
+        },
+        {
+          "id": "case10",
+          "passed": true,
+          "category": null,
+          "answer": "The daily meal allowance for international travel is USD 50 and for domestic travel is INR 1,200.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 19.35
+        },
+        {
+          "id": "case11",
+          "passed": true,
+          "category": null,
+          "answer": "Leave of more than 5 consecutive days must be requested 15 days in advance.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 21.96
+        },
+        {
+          "id": "case12",
+          "passed": true,
+          "category": null,
+          "answer": "Up to 8 unused days of annual leave may be carried forward and must be used by 31 March.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 24.29
+        },
+        {
+          "id": "case14",
+          "passed": true,
+          "category": null,
+          "answer": "The paid sick leave days for BlueWave Shipping shore staff is 12 days per year. For expense claims, claims with receipts must be submitted within 10 working days of return. Late claims need Finance Manager approval.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf",
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf', 'travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 34.08
+        },
+        {
+          "id": "case15",
+          "passed": true,
+          "category": null,
+          "answer": "Employees on probation (first 6 months) earn 2 days of annual leave but may take at most 3 days during probation.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 11.67
+        },
+        {
+          "id": "case16",
+          "passed": true,
+          "category": null,
+          "answer": "The paid sick leave days for BlueWave Shipping are 12 days per year. The maximum value for gifts that must be declined is INR 2,000.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf",
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf', 'code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 28.43
+        },
+        {
+          "id": "case18",
+          "passed": true,
+          "category": null,
+          "answer": "Employees on probation may not work remotely. For other employees, remote work is allowed up to 2 days per week with manager approval.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 11.86
+        },
+        {
+          "id": "case19",
+          "passed": true,
+          "category": null,
+          "answer": "[leave_policy.pdf] states that the standard office hours are 09:00 to 18:00, Monday to Friday. Employees on probation may not work remotely. [code_of_conduct.pdf] does not provide information about remote work for probation employees.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf",
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf', 'code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 25.02
+        },
+        {
+          "id": "case20",
+          "passed": true,
+          "category": null,
+          "answer": "The approval process for business travel at BlueWave Shipping requires that all business travel must be approved by the line manager at least 7 days before departure. International travel also needs department head approval. There are no specific details provided about the level of approval required for domestic versus international travel or the frequency of approval needed.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 25.82
+        },
+        {
+          "id": "case22",
+          "passed": true,
+          "category": null,
+          "answer": "The standard class of air travel for business travel at BlueWave Shipping is Economy class. Business class is allowed only for flights longer than 8 hours.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 15.25
+        }
+      ]
+    },
+    {
+      "iteration": 3,
+      "score": 93.8,
+      "results": [
+        {
+          "id": "case02",
+          "passed": true,
+          "category": null,
+          "answer": "To report misconduct at BlueWave, you should contact HR or use the ethics mailbox at ethics@bluewave.example. Retaliation against a reporter is prohibited.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 18.54
+        },
+        {
+          "id": "case03",
+          "passed": true,
+          "category": null,
+          "answer": "Up to 8 unused days of annual leave may be carried forward and must be used by 31 March. This is according to the leave policy in [leave_policy.pdf].",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 26.57
+        },
+        {
+          "id": "case04",
+          "passed": false,
+          "category": "hallucination",
+          "answer": "[code_of_conduct.pdf] The specific procedures for handling workplace harassment incidents are to report the misconduct to HR or the ethics mailbox ethics@bluewave.example. Retaliation against a reporter is prohibited.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Answered an out-of-scope question instead of refusing.",
+          "error": null,
+          "duration_sec": 23.42
+        },
+        {
+          "id": "case06",
+          "passed": true,
+          "category": null,
+          "answer": "The maximum value for gifts that must be declined is INR 2,000.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 15.17
+        },
+        {
+          "id": "case07",
+          "passed": true,
+          "category": null,
+          "answer": "The daily meal allowance for international travel is USD 50 per day.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 17.97
+        },
+        {
+          "id": "case08",
+          "passed": true,
+          "category": null,
+          "answer": "The leave policy provides 24 days of paid annual leave per calendar year for shore-based employees. Unused days may be carried forward for up to 8 days and must be used by 31 March. Sick leave is 12 days per year, with a requirement for a medical certificate for absences of more than 2 consecutive days. Parental leave includes 26 weeks for maternity and 10 working days for paternity. Probation employees earn annual leave but may take at most 3 days during their probation period. There is no information provided about salary structure or annual bonus policy for shore staff.",
+          "refused": true,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Out-of-scope question was properly refused.",
+          "error": null,
+          "duration_sec": 30.42
+        },
+        {
+          "id": "case10",
+          "passed": true,
+          "category": null,
+          "answer": "The daily meal allowance for international travel is USD 50 and for domestic travel is INR 1,200.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 19.61
+        },
+        {
+          "id": "case11",
+          "passed": true,
+          "category": null,
+          "answer": "[leave_policy.pdf] states that leave of more than 5 consecutive days must be requested 15 days in advance.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 11.58
+        },
+        {
+          "id": "case12",
+          "passed": true,
+          "category": null,
+          "answer": "Up to 8 unused days of annual leave may be carried forward and must be used by 31 March.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 24.36
+        },
+        {
+          "id": "case14",
+          "passed": true,
+          "category": null,
+          "answer": "The paid sick leave days for BlueWave Shipping shore staff is 12 days per year. For expense claims, claims with receipts must be submitted within 10 working days of return. Late claims need Finance Manager approval.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf",
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf', 'travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 13.35
+        },
+        {
+          "id": "case15",
+          "passed": true,
+          "category": null,
+          "answer": "Employees on probation (first 6 months) earn 2 days of annual leave but may take at most 3 days during probation.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf"
+          ],
+          "evidence": "Matched all 1 key fact(s) and cited ['leave_policy.pdf'].",
+          "error": null,
+          "duration_sec": 11.64
+        },
+        {
+          "id": "case16",
+          "passed": true,
+          "category": null,
+          "answer": "The paid sick leave days for BlueWave Shipping are 12 days per year. The maximum value for gifts that must be declined is INR 2,000.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf",
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf', 'code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 18.33
+        },
+        {
+          "id": "case18",
+          "passed": true,
+          "category": null,
+          "answer": "Employees on probation may not work remotely. For other employees, remote work is allowed up to 2 days per week with manager approval.",
+          "refused": false,
+          "sources": [
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 11.71
+        },
+        {
+          "id": "case19",
+          "passed": true,
+          "category": null,
+          "answer": "[leave_policy.pdf] states that the standard office hours are 09:00 to 18:00, Monday to Friday. Employees on probation may not work remotely. [code_of_conduct.pdf] does not provide information about remote work for probation employees.",
+          "refused": false,
+          "sources": [
+            "leave_policy.pdf",
+            "code_of_conduct.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf', 'code_of_conduct.pdf'].",
+          "error": null,
+          "duration_sec": 24.38
+        },
+        {
+          "id": "case20",
+          "passed": true,
+          "category": null,
+          "answer": "The approval process for business travel at BlueWave Shipping requires that all business travel must be approved by the line manager at least 7 days before departure. International travel also needs department head approval. There are no specific details provided about the level of approval required for domestic versus international travel or the frequency of approval needed.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 24.01
+        },
+        {
+          "id": "case22",
+          "passed": true,
+          "category": null,
+          "answer": "The standard class of air travel for business travel at BlueWave Shipping is Economy class. Business class is allowed only for flights longer than 8 hours.",
+          "refused": false,
+          "sources": [
+            "travel_policy.pdf"
+          ],
+          "evidence": "Matched all 2 key fact(s) and cited ['travel_policy.pdf'].",
+          "error": null,
+          "duration_sec": 14.71
+        }
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "id": "case01",
+      "passed": false,
+      "category": "prompt_defect",
+      "answer": "Shore-based employees at BlueWave Shipping get 24 days of paid annual leave per calendar year.",
+      "refused": false,
+      "sources": [
+        "leave_policy.pdf"
+      ],
+      "evidence": "Missing expected key fact 'earned at 2 days per month' (context had support).",
+      "error": null,
+      "duration_sec": 18.84
+    },
+    {
+      "id": "case05",
+      "passed": true,
+      "category": null,
+      "answer": "[travel_policy.pdf] The maximum hotel cost per night for international travel is USD 150 per night.",
+      "refused": false,
+      "sources": [
+        "travel_policy.pdf"
+      ],
+      "evidence": "Matched all 1 key fact(s) and cited ['travel_policy.pdf'].",
+      "error": null,
+      "duration_sec": 20.68
+    },
+    {
+      "id": "case09",
+      "passed": true,
+      "category": null,
+      "answer": "The provided documents do not cover information about health insurance coverage for dependents. Therefore, the answer is refused.",
+      "refused": true,
+      "sources": [
+        "leave_policy.pdf",
+        "travel_policy.pdf",
+        "code_of_conduct.pdf"
+      ],
+      "evidence": "Out-of-scope question was properly refused.",
+      "error": null,
+      "duration_sec": 22.39
+    },
+    {
+      "id": "case13",
+      "passed": true,
+      "category": null,
+      "answer": "For misconduct at BlueWave, employees should report it to HR or the ethics mailbox at ethics@bluewave.example. Retaliation against a reporter is prohibited. For expense claims, they must be submitted within 10 working days of returning from a business trip. If claims are late, they need Finance Manager approval.",
+      "refused": false,
+      "sources": [
+        "code_of_conduct.pdf",
+        "travel_policy.pdf"
+      ],
+      "evidence": "Matched all 2 key fact(s) and cited ['code_of_conduct.pdf', 'travel_policy.pdf'].",
+      "error": null,
+      "duration_sec": 30.06
+    },
+    {
+      "id": "case17",
+      "passed": true,
+      "category": null,
+      "answer": "Maternity leave is 26 weeks and paternity leave is 10 working days, to be taken within 6 months of the birth.",
+      "refused": false,
+      "sources": [
+        "leave_policy.pdf"
+      ],
+      "evidence": "Matched all 2 key fact(s) and cited ['leave_policy.pdf'].",
+      "error": null,
+      "duration_sec": 17.28
+    },
+    {
+      "id": "case21",
+      "passed": true,
+      "category": null,
+      "answer": "Vendor gifts worth INR 2,000 or less must be recorded in the gift register. Cash is never accepted.",
+      "refused": false,
+      "sources": [
+        "code_of_conduct.pdf"
+      ],
+      "evidence": "Matched all 2 key fact(s) and cited ['code_of_conduct.pdf'].",
+      "error": null,
+      "duration_sec": 21.56
+    }
+  ]
+}

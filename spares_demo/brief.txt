@@ -1,0 +1,1 @@
+I need an assistant for our procurement team to look up ship spare parts, check stock against reorder levels, work out order costs, and explain supplier lead times, discounts, shipping and warranty.

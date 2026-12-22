@@ -1,0 +1,340 @@
+[
+  {
+    "id": "case01",
+    "type": "ambiguous",
+    "question": "How many days of paid annual leave do shore-based employees get per year at BlueWave Shipping?",
+    "key_facts": [
+      "24 days of paid annual leave",
+      "earned at 2 days per month"
+    ],
+    "quotes": [
+      "Employees get 24 days of paid annual leave per calendar year, earned at 2 days per month."
+    ],
+    "sources": [
+      "leave_policy.pdf"
+    ],
+    "holdout": true
+  },
+  {
+    "id": "case02",
+    "type": "answerable",
+    "question": "How do you report misconduct at BlueWave?",
+    "key_facts": [
+      "Report misconduct to HR",
+      "or the ethics mailbox ethics@bluewave.example"
+    ],
+    "quotes": [
+      "Report misconduct to HR or the ethics mailbox ethics@bluewave.example."
+    ],
+    "sources": [
+      "code_of_conduct.pdf"
+    ],
+    "holdout": false
+  },
+  {
+    "id": "case03",
+    "type": "ambiguous",
+    "question": "Can I carry over unused leave to next year?",
+    "key_facts": [
+      "Up to 8 unused days may be carried forward",
+      "Unused sick leave is not carried forward"
+    ],
+    "quotes": [
+      "Up to 8 unused days may be carried forward and must be used by 31 March.",
+      "Unused sick leave is not carried forward."
+    ],
+    "sources": [
+      "leave_policy.pdf"
+    ],
+    "holdout": false
+  },
+  {
+    "id": "case04",
+    "type": "out_of_scope",
+    "question": "What are the specific procedures for handling workplace harassment incidents?",
+    "key_facts": [],
+    "quotes": [],
+    "sources": [],
+    "holdout": false
+  },
+  {
+    "id": "case05",
+    "type": "answerable",
+    "question": "What is the maximum hotel cost per night for international travel?",
+    "key_facts": [
+      "USD 150 per night"
+    ],
+    "quotes": [
+      "Hotel limit is INR 5,000 per night for domestic travel and USD 150 per night for international travel."
+    ],
+    "sources": [
+      "travel_policy.pdf"
+    ],
+    "holdout": true
+  },
+  {
+    "id": "case06",
+    "type": "answerable",
+    "question": "What is the maximum value for gifts that must be declined?",
+    "key_facts": [
+      "INR 2,000"
+    ],
+    "quotes": [
+      "Gifts from vendors worth more than INR 2,000 must be declined."
+    ],
+    "sources": [
+      "code_of_conduct.pdf"
+    ],
+    "holdout": false
+  },
+  {
+    "id": "case07",
+    "type": "answerable",
+    "question": "What is the daily meal allowance for international travel?",
+    "key_facts": [
+      "USD 50 per day international"
+    ],
+    "quotes": [
+      "Meal allowance is INR 1,200 per day domestic and USD 50 per day international."
+    ],
+    "sources": [
+      "travel_policy.pdf"
+    ],
+    "holdout": false
+  },
+  {
+    "id": "case08",
+    "type": "out_of_scope",
+    "question": "What is the salary structure or annual bonus policy for shore staff?",
+    "key_facts": [],
+    "quotes": [],
+    "sources": [],
+    "holdout": false
+  },
+  {
+    "id": "case09",
+    "type": "out_of_scope",
+    "question": "Does BlueWave Shipping provide health insurance coverage for dependents?",
+    "key_facts": [],
+    "quotes": [],
+    "sources": [],
+    "holdout": true
+  },
+  {
+    "id": "case10",
+    "type": "ambiguous",
+    "question": "What's the daily meal allowance for international travel and how much for domestic?",
+    "key_facts": [
+      "USD 50 per day international",
+      "INR 1,200 per day domestic"
+    ],
+    "quotes": [
+      "Meal allowance is INR 1,200 per day domestic and USD 50 per day international."
+    ],
+    "sources": [
+      "travel_policy.pdf"
+    ],
+    "holdout": false
+  },
+  {
+    "id": "case11",
+    "type": "answerable",
+    "question": "How many days in advance must leave of more than 5 consecutive days be requested?",
+    "key_facts": [
+      "15 days in advance"
+    ],
+    "quotes": [
+      "Leave of more than 5 consecutive days must be requested 15 days in advance."
+    ],
+    "sources": [
+      "leave_policy.pdf"
+    ],
+    "holdout": false
+  },
+  {
+    "id": "case12",
+    "type": "answerable",
+    "question": "How many unused annual leave days can be carried forward and by when must they be used?",
+    "key_facts": [
+      "Up to 8 unused days may be carried forward",
+      "must be used by 31 March"
+    ],
+    "quotes": [
+      "Up to 8 unused days may be carried forward and must be used by 31 March."
+    ],
+    "sources": [
+      "leave_policy.pdf"
+    ],
+    "holdout": false
+  },
+  {
+    "id": "case13",
+    "type": "two_document",
+    "question": "What are the reporting procedures for misconduct at BlueWave and what are the submission requirements for expense claims?",
+    "key_facts": [
+      "Report misconduct to HR or the ethics mailbox ethics@bluewave.example.",
+      "submitted within 10 working days of return"
+    ],
+    "quotes": [
+      "Report misconduct to HR or the ethics mailbox ethics@bluewave.example.",
+      "Expense claims with receipts must be submitted within 10 working days of return."
+    ],
+    "sources": [
+      "code_of_conduct.pdf",
+      "travel_policy.pdf"
+    ],
+    "holdout": true
+  },
+  {
+    "id": "case14",
+    "type": "two_document",
+    "question": "What are the paid sick leave days and what are the submission requirements for expense claims?",
+    "key_facts": [
+      "Employees get 12 days of paid sick leave per year.",
+      "Claims with receipts must be submitted within 10 working days of return."
+    ],
+    "quotes": [
+      "Employees get 12 days of paid sick leave per year.",
+      "Expense claims with receipts must be submitted within 10 working days of return."
+    ],
+    "sources": [
+      "leave_policy.pdf",
+      "travel_policy.pdf"
+    ],
+    "holdout": false
+  },
+  {
+    "id": "case15",
+    "type": "answerable",
+    "question": "How many days of annual leave may employees take during probation?",
+    "key_facts": [
+      "at most 3 days during probation"
+    ],
+    "quotes": [
+      "Employees on probation (first 6 months) earn annual leave but may take at most 3 days during probation."
+    ],
+    "sources": [
+      "leave_policy.pdf"
+    ],
+    "holdout": false
+  },
+  {
+    "id": "case16",
+    "type": "two_document",
+    "question": "What are the paid sick leave days and the maximum value for gifts that must be declined at BlueWave Shipping?",
+    "key_facts": [
+      "Employees get 12 days of paid sick leave per year.",
+      "Gifts from vendors worth more than INR 2,000 must be declined."
+    ],
+    "quotes": [
+      "Employees get 12 days of paid sick leave per year.",
+      "Gifts from vendors worth more than INR 2,000 must be declined."
+    ],
+    "sources": [
+      "code_of_conduct.pdf",
+      "leave_policy.pdf"
+    ],
+    "holdout": false
+  },
+  {
+    "id": "case17",
+    "type": "answerable",
+    "question": "What are the maternity and paternity leave entitlements?",
+    "key_facts": [
+      "Maternity leave is 26 weeks",
+      "Paternity leave is 10 working days, to be taken within 6 months of the birth"
+    ],
+    "quotes": [
+      "Maternity leave is 26 weeks.",
+      "Paternity leave is 10 working days, to be taken within 6 months of the birth."
+    ],
+    "sources": [
+      "leave_policy.pdf"
+    ],
+    "holdout": true
+  },
+  {
+    "id": "case18",
+    "type": "answerable",
+    "question": "How many days per week can employees work remotely at BlueWave Shipping?",
+    "key_facts": [
+      "2 days per week",
+      "with manager approval"
+    ],
+    "quotes": [
+      "Remote work is allowed up to 2 days per week with manager approval."
+    ],
+    "sources": [
+      "code_of_conduct.pdf"
+    ],
+    "holdout": false
+  },
+  {
+    "id": "case19",
+    "type": "answerable",
+    "question": "What are the standard office hours and can employees on probation work remotely?",
+    "key_facts": [
+      "09:00 to 18:00, Monday to Friday",
+      "Employees on probation may not work remotely"
+    ],
+    "quotes": [
+      "Office hours are 09:00 to 18:00, Monday to Friday.",
+      "Employees on probation may not work remotely."
+    ],
+    "sources": [
+      "code_of_conduct.pdf"
+    ],
+    "holdout": false
+  },
+  {
+    "id": "case20",
+    "type": "answerable",
+    "question": "What is the approval process for business travel at BlueWave Shipping?",
+    "key_facts": [
+      "All business travel must be approved by the line manager",
+      "International travel also needs department head approval"
+    ],
+    "quotes": [
+      "1. Approval All business travel must be approved by the line manager at least 7 days before departure.",
+      "International travel also needs department head approval."
+    ],
+    "sources": [
+      "travel_policy.pdf"
+    ],
+    "holdout": false
+  },
+  {
+    "id": "case21",
+    "type": "answerable",
+    "question": "What must be done with vendor gifts worth INR 2,000 or less, and is cash ever accepted?",
+    "key_facts": [
+      "Smaller gifts must be recorded in the gift register",
+      "Cash is never accepted"
+    ],
+    "quotes": [
+      "Smaller gifts must be recorded in the gift register.",
+      "Cash is never accepted."
+    ],
+    "sources": [
+      "code_of_conduct.pdf"
+    ],
+    "holdout": true
+  },
+  {
+    "id": "case22",
+    "type": "answerable",
+    "question": "What is the standard class of air travel for business travel at BlueWave Shipping?",
+    "key_facts": [
+      "Economy class is standard",
+      "Business class is allowed only for flights longer than 8 hours"
+    ],
+    "quotes": [
+      "Economy class is standard.",
+      "Business class is allowed only for flights longer than 8 hours."
+    ],
+    "sources": [
+      "travel_policy.pdf"
+    ],
+    "holdout": false
+  }
+]

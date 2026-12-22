@@ -1,0 +1,9 @@
+scope: must_answer
+audience: shore staff
+tone: polite and short
+must_answer:
+- leave policy
+- business travel policy
+- code of conduct
+must_refuse: []
+unsupported_requests: []
